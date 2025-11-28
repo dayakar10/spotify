@@ -1,0 +1,262 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+}
+
+#nav{
+    /* border: 2px solid ; */
+    height: 80px;
+    background-color: black;
+    color: #fff;
+
+}
+
+#sub-nav{
+    /* border: 2px solid red; */
+    height: inherit;
+    width: 70%;
+    margin: auto;
+}
+
+#sub-nav span svg{
+    height: 2em;
+    margin-top: 20px;
+    fill: #fff;
+}
+
+#sub-nav div {
+    /* border: 2px solid; */
+    width: 540px;
+    position: absolute;
+    left: 51%;
+    top: 30px;
+}
+
+#sub-nav div span{
+    font-weight: 600;
+    font-size: 17px;
+}
+
+#sub-nav div span+span{
+    padding-left: 34px;
+} 
+
+#sub-nav div span:hover{
+    cursor: pointer;
+    color: #1ed760;
+}
+#sub-nav div span:nth-child(4){
+    cursor: none;
+    color: #fff;
+}
+#section{
+    /* border: 2px solid; */
+    height: 500px;
+    background-color: rgb(180, 155, 200);;
+}
+#section h1{
+    text-align: center;
+    font-weight: 600;
+    font-size: 38px;
+    padding-top: 100px;
+}
+#section h2{
+    text-align: center;
+    padding-top: 30px;
+    font-size: 24px;
+    font-weight: 450;
+}
+
+#section button{
+    margin-left: 43%;
+    margin-top: 30px;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px 34px;
+    border-radius: 30px;
+    border: none;
+    background-color: #000;
+    color: #fff;
+}
+
+#section button:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#section p{
+    text-align: center;
+    padding-top: 30px;
+    font-size: 10px;
+
+}
+
+#section p a{
+    text-decoration: underline;
+}
+#middle{
+    /* border: 4px solid; */
+    height: 400px;
+    width:100%;
+    display: flex;
+    justify-content:space-around;
+    width: 80%;
+    margin: auto;
+    
+}
+h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+    padding-top: 50px;
+    padding-bottom: 24px;
+}
+
+#middle div{
+    /* border: 2px solid yellow; */
+    height: 400px;
+    width: 300px;
+    margin: 10px;
+    align-items: center;
+}
+
+#middle img{
+    height: 170px;
+    margin: 50px;
+    margin-bottom: 40px;
+    
+}
+#middle h2{
+    padding-bottom: 20px;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+#middle p{
+    text-align: center;
+    font-weight: 520;
+    
+}
+
+#footer{
+    border: 2px solid red;
+    height: 600px;
+    background-color: #f9f9f9;
+}
+#footer p{
+    text-align: center;
+    font-weight: 520;
+    padding-bottom: 25px;
+}
+
+#details{
+   border: 2px solid;
+   height: 330px;
+   width: 70%;
+   margin: auto;
+   background-color: #fff;
+}
+
+#details summary{
+    padding: 10px 0;
+
+}
+
+section{
+    border: 2px solid yellow;
+    height:600px;
+    background-color: #000;
+}
+
+#end{
+    /* border: 2px solid red; */
+    height: 400px;
+    width: 70%;
+    margin: auto;
+    margin-top:60px;
+    display: flex;
+    
+}
+
+.ul h2{
+    color: #919496;
+    font-size: 17px;
+    padding-bottom: ;
+}
+#img{
+    /* border: 2px solid blue; */
+    height: 250px;
+    width: 150px;
+    margin: 30px;
+    fill: #fff;
+}
+#img svg{
+    height: 40px;
+}
+
+.ul{
+    /* border: 2px solid; */
+    height: 300px;
+    width: 160px;
+    margin: 15px;
+    margin-top: 30px;
+}
+.ul li{
+    list-style: none;
+    line-height: 35px;
+    font-size: 16px;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    color: #fff;
+
+}
+
+.ul li:hover{
+    color: green;
+    cursor: pointer;
+}
+
+#last{
+    /* border: 2px solid yellow; */
+    height: 102px;
+     width: 70%;
+     margin: auto;
+}
+
+#last ul{
+    display: flex;
+   
+}
+
+#last ul li{
+    
+    color: #919496;
+    list-style: none;
+    padding: 10px;
+    font-size: 12px;
+}
+
+#details summary{
+   padding: 20px;
+   margin: 20px;
+}
+
+#details span svg{
+    height: 36px;
+    width: 36px;
+}
+
+#ol li{
+    list-style: none;
+}
+#ol li span svg{
+    margin-left: 500px;
+    transform: rotate(180deg);
+}
